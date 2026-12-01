@@ -1,0 +1,1552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Building a Custom Laundry on a Budget — A Simple Step-by-Step Guide</title>
+  <meta name="description" content="A practical, budget-friendly guide to planning and building custom laundry cabinets from scratch—from a paper sketch and AI renders to a garage sawhorse setup and interactive cut-list planner." />
+  <!-- Crisp editorial & handwritten Google Fonts with graceful offline fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Patrick+Hand&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbfbf9;
+      --paper: #ffffff;
+      --slate-soft: #f1f5f9;
+      --slate-mid: #e2e8f0;
+      --border: #cbd5e1;
+      --ink: #0f172a;
+      --ink-body: #334155;
+      --muted: #64748b;
+      --accent: #0f172a;
+      --highlight-yellow: #fef3c7;
+      --highlight-blue: #e0f2fe;
+      --highlight-green: #dcfce7;
+      --highlight-Oak: #f5ebe0;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-serif: 'Newsreader', Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif;
+      --font-hand: 'Patrick Hand', 'Caveat', 'Bradley Hand', 'Segoe Print', cursive;
+      --font-hand-bold: 'Caveat', 'Patrick Hand', 'Bradley Hand', cursive;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      /* Subtle dot-grid notebook texture */
+      background-image: radial-gradient(#cbd5e1 0.75px, transparent 0.75px);
+      background-size: 24px 24px;
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Minimal Medium-Style Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(251, 251, 249, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--slate-mid);
+    }
+    .topbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand-tag {
+      font-family: var(--font-hand);
+      font-size: 1.05rem;
+      background: var(--slate-soft);
+      border: 1px dashed var(--border);
+      padding: 1px 10px;
+      border-radius: 999px;
+      color: var(--ink-body);
+      font-weight: 400;
+    }
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .nav-pills a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 999px;
+      transition: all 0.15s;
+    }
+    .nav-pills a:hover {
+      color: var(--ink);
+      background: var(--slate-soft);
+    }
+
+    /* Editorial Container */
+    .article-shell {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 36px 20px 80px;
+    }
+
+    /* Medium-Style Narrow Prose Column */
+    .prose-col {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Article Header */
+    .article-meta {
+      font-family: var(--font-hand);
+      font-size: 1.2rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h1.article-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4.2vw, 2.85rem);
+      font-weight: 600;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 0 0 16px;
+    }
+    .article-subtitle {
+      font-size: 1.15rem;
+      color: var(--muted);
+      line-height: 1.55;
+      margin: 0 0 24px;
+      font-weight: 400;
+    }
+    .author-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 14px 0;
+      border-top: 1px solid var(--slate-mid);
+      border-bottom: 1px solid var(--slate-mid);
+      margin-bottom: 32px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .author-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .avatar-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: #fff;
+      font-family: var(--font-hand-bold);
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Typography & Handwritten Highlights */
+    .prose-col p {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      line-height: 1.78;
+      color: var(--ink-body);
+      margin: 0 0 22px;
+    }
+    .prose-col ul, .prose-col ol {
+      font-family: var(--font-serif);
+      font-size: 1.14rem;
+      line-height: 1.72;
+      color: var(--ink-body);
+      margin: 0 0 24px;
+      padding-left: 24px;
+    }
+    .prose-col li {
+      margin-bottom: 10px;
+    }
+    .hl-yellow {
+      background: linear-gradient(104deg, rgba(254, 243, 199, 0) 0.9%, #fef3c7 2.4%, rgba(254, 243, 199, 0.5) 5.8%, rgba(254, 243, 199, 0.2) 93%, rgba(254, 243, 199, 0.7) 96%, rgba(254, 243, 199, 0) 98%);
+      padding: 0 4px;
+      border-radius: 4px;
+    }
+    .hl-blue {
+      background: var(--highlight-blue);
+      padding: 0 5px;
+      border-radius: 4px;
+    }
+    .hl-green {
+      background: var(--highlight-green);
+      padding: 0 5px;
+      border-radius: 4px;
+    }
+    .hand-underline {
+      text-decoration: underline;
+      text-decoration-style: wavy;
+      text-decoration-color: #64748b;
+      text-underline-offset: 4px;
+    }
+
+    /* Section Headings */
+    .step-header {
+      margin: 48px 0 18px;
+    }
+    .step-badge {
+      display: inline-block;
+      font-family: var(--font-hand);
+      font-size: 1.15rem;
+      color: var(--ink);
+      background: var(--slate-soft);
+      border: 1.5px dashed var(--ink);
+      padding: 2px 12px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      transform: rotate(-1deg);
+    }
+    .step-header h2 {
+      font-family: var(--font-sans);
+      font-size: clamp(1.4rem, 2.8vw, 1.8rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 4px 0 0;
+    }
+
+    /* Handwritten Sketchnote Card (Inspired by user's uploaded reference, in clean slate/grey/black tones) */
+    .sketch-box {
+      background: var(--paper);
+      border: 2px dashed #475569;
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0;
+      position: relative;
+      box-shadow: 4px 4px 0px #e2e8f0;
+    }
+    .sketch-tape {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-1.5deg);
+      background: #e2e8f0;
+      border: 1px dashed #94a3b8;
+      padding: 2px 18px;
+      font-family: var(--font-hand);
+      font-size: 0.95rem;
+      color: #334155;
+      border-radius: 4px;
+    }
+    .sketch-box h3 {
+      font-family: var(--font-hand-bold);
+      font-size: 1.55rem;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .sketch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      font-family: var(--font-hand);
+      font-size: 1.15rem;
+      color: var(--ink-body);
+    }
+    .sketch-item {
+      background: var(--slate-soft);
+      border: 1px solid var(--slate-mid);
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+    .sketch-item strong {
+      display: block;
+      color: var(--ink);
+      font-size: 1.2rem;
+    }
+
+    /* Interactive Gallery Slider with Side Thumbnails */
+    .slider-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      margin: 28px 0 36px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    .slider-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--slate-mid);
+    }
+    .slider-title {
+      font-family: var(--font-hand-bold);
+      font-size: 1.45rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .slider-counter {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: var(--slate-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .slider-layout {
+      display: grid;
+      grid-template-columns: 1fr 165px;
+      gap: 14px;
+      align-items: start;
+    }
+    .slider-main {
+      position: relative;
+      background: var(--slate-soft);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--slate-mid);
+    }
+    .slider-main-img-wrap {
+      width: 100%;
+      height: 460px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      position: relative;
+    }
+    .slider-main-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      cursor: zoom-in;
+      transition: opacity 0.2s ease;
+    }
+    .slider-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      transition: all 0.15s;
+    }
+    .slider-nav-btn:hover {
+      background: #ffffff;
+      transform: translateY(-50%) scale(1.06);
+    }
+    .slider-nav-btn.prev { left: 12px; }
+    .slider-nav-btn.next { right: 12px; }
+
+    .slider-caption-bar {
+      padding: 14px 16px;
+      background: var(--paper);
+      border-top: 1px solid var(--slate-mid);
+    }
+    .slider-caption-bar strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .slider-caption-bar span {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+      display: block;
+    }
+
+    /* Side Thumbnails Strip */
+    .slider-thumbs {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 535px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+    .thumb-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px;
+      border-radius: 10px;
+      border: 2px solid transparent;
+      background: var(--slate-soft);
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.15s;
+    }
+    .thumb-btn:hover {
+      border-color: var(--border);
+    }
+    .thumb-btn.active {
+      border-color: var(--ink);
+      background: var(--paper);
+      box-shadow: 0 2px 6px rgba(15,23,42,0.08);
+    }
+    .thumb-btn img {
+      width: 54px;
+      height: 54px;
+      object-fit: cover;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .thumb-label {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      line-height: 1.25;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
+
+    /* Responsive Breakpoint for Mobile / Tablet */
+    @media (max-width: 740px) {
+      .slider-layout {
+        grid-template-columns: 1fr;
+      }
+      .slider-main-img-wrap {
+        height: 320px;
+      }
+      .slider-thumbs {
+        flex-direction: row;
+        overflow-x: auto;
+        max-height: none;
+        padding-bottom: 4px;
+      }
+      .thumb-btn {
+        min-width: 135px;
+      }
+      .topbar-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    /* Simple Budget & Tools List */
+    .budget-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 28px;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      font-size: 0.92rem;
+    }
+    .budget-table th, .budget-table td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--slate-mid);
+    }
+    .budget-table th {
+      background: var(--slate-soft);
+      font-weight: 600;
+      color: var(--ink);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .budget-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Interactive 1:10 Simulator Box (Clean Light Slate Styling) */
+    .sim-wrapper {
+      background: var(--paper);
+      border: 2px solid var(--ink);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 28px;
+      box-shadow: 6px 6px 0px #cbd5e1;
+    }
+    .controls-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.82rem;
+    }
+    .control-box {
+      background: var(--slate-soft);
+      border: 1px solid var(--slate-mid);
+      border-radius: 10px;
+      padding: 9px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .control-box label {
+      font-weight: 700;
+      color: var(--ink-body);
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      display: flex;
+      justify-content: space-between;
+    }
+    select {
+      background: var(--paper);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    input[type="range"] {
+      accent-color: var(--ink);
+      width: 100%;
+    }
+    .canvas-wrap {
+      width: 100%;
+      background: var(--slate-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      overflow-x: auto;
+    }
+    canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: crosshair;
+    }
+    .inspector-box {
+      margin-top: 12px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      background: var(--slate-soft);
+      border: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.86rem;
+    }
+    .cutlist-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .cut-card {
+      background: var(--slate-soft);
+      border: 1px solid var(--slate-mid);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .cut-card h3 {
+      margin: 0 0 8px;
+      font-size: 0.92rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.81rem;
+    }
+    .stat-row:last-child { border-bottom: none; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+
+    /* Full-Screen Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.92);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 95vw;
+      max-height: 90vh;
+      border-radius: 10px;
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      background: #ffffff;
+      color: #0f172a;
+      border: none;
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--slate-mid);
+      text-align: center;
+      font-family: var(--font-hand);
+      font-size: 1.15rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Clean Minimal Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <span>Laundry DIY Notes</span>
+        <span class="brand-tag">Budget Build Guide</span>
+      </a>
+      <nav class="nav-pills">
+        <a href="#step-1">1. Sketch & Math</a>
+        <a href="#step-2">2. AI Renders</a>
+        <a href="#step-3">3. Materials & Tools</a>
+        <a href="#step-4">4. Final Result</a>
+        <a href="#simulator">5. Interactive Planner</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="article-shell">
+
+    <!-- Article Intro (Medium Style) -->
+    <div class="prose-col">
+      <div class="article-meta">
+        <span>✏️ Practical DIY Notes</span>
+        <span>•</span>
+        <span>6 min read</span>
+      </div>
+      <h1 class="article-title">How to Build a Custom Laundry on a Budget (In 5 Simple Steps)</h1>
+      <p class="article-subtitle">
+        We had a bare 3.28-meter laundry wall, a tight budget, and tiled floors we didn’t want to drill into. Here are my notes on how we planned it on paper, tested layouts with AI, cut our own panels in the garage, and put it together step by step.
+      </p>
+
+      <div class="author-bar">
+        <div class="author-left">
+          <div class="avatar-circle">R</div>
+          <div>
+            <strong style="color:var(--ink); display:block; line-height:1.2;">Personal Build Log & Open Planner</strong>
+            <span>Melbourne, VIC • Shared so anyone can copy the measurements & cut list</span>
+          </div>
+        </div>
+        <div style="font-family:var(--font-hand); font-size:1.1rem; color:var(--ink-body);">
+          Total wall: 328 cm • $200 Marketplace overheads
+        </div>
+      </div>
+
+      <p>
+        If you have ever priced custom laundry cabinetry, you know how quickly a small utility room turns into a multi-thousand-dollar quote. On the flip side, standard off-the-shelf flatpacks rarely match your exact wall length—leaving awkward gaps where dust and detergent bottles collect.
+      </p>
+      <p>
+        Our laundry started as a blank <span class="hl-yellow">328 cm plaster wall</span> with a 60 cm stainless trough in the right corner, two loose appliances, and two wall power sockets. By breaking the project down into five small steps—and picking up a few genuinely helpful cutting jigs—we built a full wall-to-wall laundry ourselves on a sensible budget.
+      </p>
+    </div>
+
+    <!-- Handwritten Sketchnote Summary Box -->
+    <div class="sketch-box">
+      <span class="sketch-tape">📌 Quick Notebook Summary</span>
+      <h3>The 5-Step Budget Laundry Blueprint</h3>
+      <div class="sketch-grid">
+        <div class="sketch-item">
+          <strong>1. Measure & Sketch First</strong>
+          Map out your fixed points (trough, power points, door swing) on paper before buying timber.
+        </div>
+        <div class="sketch-item">
+          <strong>2. Find Overheads Secondhand</strong>
+          A $200 Facebook Marketplace set (60 + 45 + 90 cm = 195 cm) gave us our anchor measurement.
+        </div>
+        <div class="sketch-item">
+          <strong>3. Validate with AI & Simulators</strong>
+          Use AI renders to preview colors, and a 1:10 layout tool to check 16mm vs 18mm panel clearances.
+        </div>
+        <div class="sketch-item">
+          <strong>4. Use a Track Jig on Sawhorses</strong>
+          A Kreg Accu-Cut 600mm jig + yellow Bunnings sawhorses let a regular circular saw cut like a workshop saw.
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 1 & 2: SKETCHING & AI RENDERS -->
+    <div id="step-1" class="prose-col">
+      <div class="step-header">
+        <span class="step-badge">Step 1 & 2 • Planning on Paper & Testing with AI</span>
+        <h2>Start With a Pencil Sketch, Then Let AI Help You Visualize</h2>
+      </div>
+      <p>
+        Everything started with a $200 Facebook Marketplace find: three white overhead cupboards measuring <strong>60 cm, 45 cm, and 90 cm</strong> (<strong>195 cm total</strong>). Once we had those, the rest of the room’s math fell into place on a single sheet of paper:
+      </p>
+      <ul>
+        <li><strong>Right Zone (0 – 60 cm):</strong> Keep the existing 60 cm Everhard laundry trough and hang the 60 cm overhead cupboard above its tiled splashback.</li>
+        <li><strong>Middle Appliance Zone (60 – 195 cm):</strong> Cut a 200 cm <span class="hl-yellow">Practa Eureka Oak benchtop</span> from Bunnings down to <strong>135 cm</strong> so its left edge finishes <em>flush</em> with the overhead cupboards at 195 cm. Underneath sit the black Samsung washer and white Haier heat-pump dryer side by side.</li>
+        <li><strong>Left Tall Storage Zone (195 – 328 cm):</strong> Use the remaining <strong>133 cm</strong> up to the doorway for two full-height, 45 cm deep open shelving towers (a <strong>60 cm outer utility tower</strong> over the left power socket, and a <strong>70 cm inner tower</strong> sized to fit two grey laundry baskets side by side on each shelf).</li>
+      </ul>
+      <p id="step-2">
+        We used Gemini image generation to preview how the warm oak benchtop would look against the white melamine. One lesson worth sharing: <span class="hand-underline">early AI renders love to invent measurements</span> (our first AI render put a giant empty gap between the washer and dryer). Feeding the exact centimeter math back into the prompt fixed the render and gave us a clear target photo to build toward.
+      </p>
+    </div>
+
+    <!-- INTERACTIVE SLIDER 1: THE JOURNEY (BEFORE -> SKETCH -> AI -> GARAGE) -->
+    <div class="slider-card">
+      <div class="slider-header">
+        <div class="slider-title">📸 Build Journey Slider: From Blank Wall to Garage Workshop</div>
+        <span id="journey-counter" class="slider-counter">1 / 6</span>
+      </div>
+      <div class="slider-layout">
+        <div class="slider-main">
+          <div class="slider-main-img-wrap">
+            <img id="journey-main-img" src="images/journey/01-empty-wall-before.jpg" alt="Build journey slide" onclick="openLightbox(this.src)" />
+            <button class="slider-nav-btn prev" onclick="stepSlider('journey', -1)" aria-label="Previous photo">‹</button>
+            <button class="slider-nav-btn next" onclick="stepSlider('journey', 1)" aria-label="Next photo">›</button>
+          </div>
+          <div class="slider-caption-bar">
+            <strong id="journey-caption-title">1. The Starting Point (328 cm Wall)</strong>
+            <span id="journey-caption-desc">A bare 268 cm wall to the left of the 60 cm corner trough, two fixed power points, and tiled floors we didn't want to drill into.</span>
+          </div>
+        </div>
+        <div id="journey-thumbs" class="slider-thumbs"></div>
+      </div>
+    </div>
+
+    <!-- STEP 3: MATERIALS, TOOLS & GARAGE SETUP -->
+    <div id="step-3" class="prose-col">
+      <div class="step-header">
+        <span class="step-badge">Step 3 • Sourcing Materials & Setting Up a Garage Station</span>
+        <h2>Where We Bought the Boards and the Tools That Made It Easy</h2>
+      </div>
+      <p>
+        You don’t need a commercial cabinet shop to get clean, square melamine cabinets, but cutting sheets on the garage floor is a recipe for chipped edges and a sore back. Two budget-friendly tool investments made all the difference:
+      </p>
+      <ul>
+        <li><strong>Yellow Folding Sawhorses (Bunnings):</strong> Setting two sawhorses up in the garage with sacrificial timber rails gave us a solid, waist-high workbench for clamping and cutting full sheets safely.</li>
+        <li><strong>Kreg Accu-Cut 600mm Circular Saw Track Jig:</strong> Melamine chips easily if your saw wanders even slightly. Sliding a regular cordless circular saw along the Kreg 600mm track gave us straight, factory-clean crosscuts on every 450 mm shelf and across the 28 mm oak benchtop.</li>
+      </ul>
+
+      <table class="budget-table">
+        <thead>
+          <tr>
+            <th>Item / Task</th>
+            <th>Where We Sourced It / What We Used</th>
+            <th>Builder’s Tip</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Overhead Cabinets</strong></td>
+            <td>Facebook Marketplace ($200 for 60 + 45 + 90 cm)</td>
+            <td>Hang overheads first using a <strong>Ryobi stud finder</strong> so everything below aligns to them.</td>
+          </tr>
+          <tr>
+            <td><strong>White Melamine Panels</strong></td>
+            <td><strong>Kastoria Furniture (Braybrook)</strong></td>
+            <td>Pre-drilled peg holes on the vertical gables make adjusting basket heights effortless later.</td>
+          </tr>
+          <tr>
+            <td><strong>Benchtop & Hardware</strong></td>
+            <td><strong>Bunnings</strong> (Practa Eureka Oak 2000×600×28mm)</td>
+            <td>Cut from the underside with painter's tape along the cut line; finish raw ends with iron-on edging.</td>
+          </tr>
+          <tr>
+            <td><strong>Under-Bench Box Frame</strong></td>
+            <td>16mm / 18mm Melamine Gables + Rear Wall Support</td>
+            <td>Add a vertical panel right beside the 50 cm deep sink to support the 60 cm deep benchtop front corner.</td>
+          </tr>
+          <tr>
+            <td><strong>Electrical & Caulking</strong></td>
+            <td>Licensed Electrician + Sanitary Wet-Area Silicone</td>
+            <td>Have an electrician flush-mount the left socket into the cabinet back; caulk the base to the floor tiles instead of drilling.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- STEP 4: THE FINISHED LAUNDRY (CURATED SLIDER WITH SIDE THUMBNAILS) -->
+    <div id="step-4" class="prose-col">
+      <div class="step-header">
+        <span class="step-badge">Step 4 • Reality Validation</span>
+        <h2>The Finished Laundry (And How Close It Came to the Plan)</h2>
+      </div>
+      <p>
+        Once the overheads were anchored into the wall studs, we built the open-front, open-bottom support box around the washing machine and dryer—using a vertical panel beside the sink, a center divider between the machines, and top support rails anchored to the wall. A bead of wet-area silicone along the floor tiles keeps the panels locked in place without a single screw in the tiles.
+      </p>
+      <p>
+        We drilled a neat circular grommet hole at the back of the Eureka Oak benchtop so both appliance power cords feed straight up to the center power point, and slotted six grey laundry baskets into the 70 cm tower. Click through the 5 photos below to see the completed build:
+      </p>
+    </div>
+
+    <!-- INTERACTIVE SLIDER 2: CURATED 5 FINAL IMAGES WITH SIDE THUMBNAILS -->
+    <div class="slider-card">
+      <div class="slider-header">
+        <div class="slider-title">✨ Completed Build Gallery (5 Key Views)</div>
+        <span id="final-counter" class="slider-counter">1 / 5</span>
+      </div>
+      <div class="slider-layout">
+        <div class="slider-main">
+          <div class="slider-main-img-wrap">
+            <img id="final-main-img" src="images/final/01-completed-full-view.jpg" alt="Final laundry build" onclick="openLightbox(this.src)" />
+            <button class="slider-nav-btn prev" onclick="stepSlider('final', -1)" aria-label="Previous photo">‹</button>
+            <button class="slider-nav-btn next" onclick="stepSlider('final', 1)" aria-label="Next photo">›</button>
+          </div>
+          <div class="slider-caption-bar">
+            <strong id="final-caption-title">1. Full Right-to-Left View</strong>
+            <span id="final-caption-desc">The completed 3.28m wall: Everhard trough on the right, Eureka Oak benchtop over the Samsung washer & Haier dryer, 195 cm overheads above, and dual tall towers on the left.</span>
+          </div>
+        </div>
+        <div id="final-thumbs" class="slider-thumbs"></div>
+      </div>
+    </div>
+
+    <!-- STEP 5: INTERACTIVE 1:10 SIMULATOR & CUT LIST -->
+    <div id="simulator" class="prose-col">
+      <div class="step-header">
+        <span class="step-badge">Step 5 • Try the Interactive Planner</span>
+        <h2>Interactive 1:10 Scale Simulator & Cut-List Calculator</h2>
+      </div>
+      <p>
+        If you’re planning your own laundry, you can use the interactive blueprint below—the same one we used to test <span class="hl-blue">16 mm vs. 18 mm melamine thickness</span> and compare building a full 3-sided under-bench box frame versus using a rear stud ledger rail. Hover over any piece on the drawing to inspect its dimensions, and watch the cut list update below.
+      </p>
+    </div>
+
+    <div class="sim-wrapper">
+      <div class="controls-bar">
+        <div class="control-box">
+          <label><span>1. Melamine Thickness</span><span id="thick-readout" class="mono">16 mm</span></label>
+          <select id="thick-select" onchange="updateAll()">
+            <option value="16" selected>16 mm Standard White Melamine</option>
+            <option value="18">18 mm Moisture-Resistant Melamine</option>
+            <option value="mix">Mix: 16 mm Tall Units + 18 mm Appliance Frame</option>
+          </select>
+        </div>
+
+        <div class="control-box">
+          <label><span>2. Under-Bench Framing</span></label>
+          <select id="frame-select" onchange="updateAll()">
+            <option value="hybrid" selected>★ Built Layout: Right Gable + Center Divider + Ledger</option>
+            <option value="ubox">Full 3-Sided U-Box (Left + Center + Right + Top Rails)</option>
+            <option value="ledger">Minimal: Rear Stud Ledger + Center Divider Only</option>
+          </select>
+        </div>
+
+        <div class="control-box">
+          <label><span>3. Back Wall Support</span></label>
+          <select id="back-select" onchange="updateAll()">
+            <option value="ledger" selected>70×35mm Pine Stud Ledger (Full 600mm Depth)</option>
+            <option value="rail">100mm Melamine Top Rear Stretcher Rail</option>
+            <option value="fullback">Full 16/18mm Back Sheet (Reduces Depth)</option>
+          </select>
+        </div>
+
+        <div class="control-box">
+          <label><span>4. Left Tall Storage (133 cm)</span></label>
+          <select id="preset-select" onchange="updateAll()">
+            <option value="built" selected>★ Built Layout: 60cm Utility/GPO + 70cm 3×2 Basket Tower</option>
+            <option value="A">Alternative A: Symmetric Dual 66.5cm Towers</option>
+            <option value="B">Alternative B: Hanging Rail + Hampers + Vacuum Slot</option>
+          </select>
+        </div>
+
+        <div class="control-box">
+          <label><span>5. Splash Gap & Height</span><span id="slider-readout" class="mono">15mm | 88.0cm</span></label>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <span style="font-size:0.72rem; color:var(--muted);">Gap:</span>
+            <input id="gap-slider" type="range" min="0.5" max="2.5" step="0.5" value="1.5" oninput="updateAll()" />
+            <span style="font-size:0.72rem; color:var(--muted);">H:</span>
+            <input id="height-slider" type="range" min="86" max="90" step="0.5" value="88" oninput="updateAll()" />
+          </div>
+        </div>
+
+        <div class="control-box" style="justify-content:center;">
+          <label style="cursor:pointer; display:flex; align-items:center; gap:6px; text-transform:none; font-size:0.8rem; color:var(--ink);">
+            <input id="xray-toggle" type="checkbox" checked onchange="draw()" />
+            Show X-Ray (Stud Ledger, Grommet & GPOs)
+          </label>
+          <div id="clearance-summary" class="mono" style="font-size:0.73rem; color:#059669;"></div>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="elevCanvas" width="1080" height="400"></canvas>
+      </div>
+
+      <div class="inspector-box">
+        <div>
+          <strong id="insp-title">Hover over any panel, appliance bay, or cabinet in the drawing above to inspect dimensions</strong>
+          <div id="insp-desc" style="color:var(--muted); margin-top:2px;">Cut lists below update automatically as you adjust thickness, framing style, or sliders.</div>
+        </div>
+        <div id="insp-badge" class="mono badge">Bay Clear Width: 65.1 cm each</div>
+      </div>
+
+      <div class="cutlist-grid">
+        <div class="cut-card">
+          <h3><span>Appliance Frame Cut List</span><span id="cut-mode-badge" class="badge">Hybrid • 16mm</span></h3>
+          <div id="appliance-cut-rows"></div>
+        </div>
+
+        <div class="cut-card">
+          <h3><span>Left Tall Towers (1330 mm Total)</span><span id="cut-tall-badge" class="badge">16 mm Melamine</span></h3>
+          <div id="tall-cut-rows"></div>
+        </div>
+
+        <div class="cut-card">
+          <h3><span>Eureka Oak Benchtop Cuts</span><span class="badge">2000 × 600 × 28 mm</span></h3>
+          <div class="stat-row"><span>1. Main Appliance Benchtop:</span><span id="cut-bench-len" class="mono">1335 × 600 × 28 mm</span></div>
+          <div class="stat-row"><span>2. Rear Cable Grommet Hole:</span><span class="mono">60 mm Ø (Under GPO 2)</span></div>
+          <div class="stat-row"><span>3. Silicone Joint at Sink:</span><span id="cut-gap-len" class="mono">15 mm (Sanitary Caulk)</span></div>
+          <div class="stat-row"><span>4. Remaining Oak Offcut:</span><span id="cut-oak-shelf" class="mono">662 × 600 × 28 mm</span></div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Thanks for reading! Built with patience, a Kreg 600mm track jig, yellow Bunnings sawhorses, and plenty of measuring twice.
+    </footer>
+  </main>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕ Close</button>
+    <img id="lightbox-img" src="" alt="Enlarged view" />
+  </div>
+
+  <script>
+    /* =====================================================================
+       1. INTERACTIVE IMAGE SLIDERS WITH SIDE THUMBNAILS
+       ===================================================================== */
+    const sliders = {
+      journey: {
+        index: 0,
+        items: [
+          {
+            src: 'images/journey/01-empty-wall-before.jpg',
+            thumbLabel: '1. Empty Wall',
+            title: '1. The Starting Point (328 cm Total Wall)',
+            desc: 'A bare 268 cm plaster wall to the left of the 60 cm Everhard trough, two fixed power points, and tiled floors we could not drill into.'
+          },
+          {
+            src: 'images/journey/02-paper-sketch-plan.jpg',
+            thumbLabel: '2. Paper Sketch',
+            title: '2. Locking in the Math on Paper First',
+            desc: 'Sketching the 2m tall left storage split (60 cm + 70 cm), the $200 Marketplace overheads (90 + 45 + 60 cm), power points, and under-bench support panels.'
+          },
+          {
+            src: 'images/journey/03-ai-target-render.jpg',
+            thumbLabel: '3. AI Target Render',
+            title: '3. Validated AI Render (After Fixing Early AI Gaps)',
+            desc: 'Using exact centimeter constraints to visualize the flush 195 cm overhead/benchtop alignment, side-by-side appliances, and dual tall towers.'
+          },
+          {
+            src: 'images/journey/04-melamine-pickup-van.jpg',
+            thumbLabel: '4. Melamine Haul',
+            title: '4. Picking Up Melamine Sheets from Kastoria Furniture (Braybrook)',
+            desc: 'Loading pre-drilled white melamine panels and framing timber flat into the van with a hand trolley.'
+          },
+          {
+            src: 'images/journey/05-garage-sawhorse-station.jpg',
+            thumbLabel: '5. Garage Sawhorses',
+            title: '5. The Garage Workstation: Bunnings Yellow Sawhorses + Circular Saw',
+            desc: 'Setting up a waist-high cutting table on yellow folding sawhorses so every cut with the Kreg Accu-Cut 600mm jig stayed dead straight.'
+          },
+          {
+            src: 'images/journey/06-overheads-mounted.jpg',
+            thumbLabel: '6. Overheads Up',
+            title: '6. Hanging the Overheads First',
+            desc: 'Locating the wall studs and mounting the first overhead cabinets above the Everhard sink to establish our 195 cm reference line.'
+          }
+        ]
+      },
+      final: {
+        index: 0,
+        items: [
+          {
+            src: 'images/final/01-completed-full-view.jpg',
+            thumbLabel: '1. Full Room View',
+            title: '1. Completed Right-to-Left Laundry Build',
+            desc: 'The finished room: 60 cm Everhard trough on the right, 135 cm Eureka Oak benchtop over the Samsung washer & Haier dryer, 195 cm overheads, and dual tall towers.'
+          },
+          {
+            src: 'images/final/02-benchtop-grommet-alignment.jpg',
+            thumbLabel: '2. Bench & Grommet',
+            title: '2. Flush 195 cm Alignment & Rear Cable Grommet',
+            desc: 'The overhead cabinets and Eureka Oak benchtop finish in one clean vertical line, with a rear black grommet routing both appliance power cords neatly to the wall outlet.'
+          },
+          {
+            src: 'images/final/03-laundry-basket-matrix.jpg',
+            thumbLabel: '3. 3×2 Basket Grid',
+            title: '3. The 70 cm Inner Tower: 6 Grey Laundry Baskets in a 3×2 Grid',
+            desc: 'Sized so two ventilated grey hampers slide onto each shelf side by side, keeping sorting effortless.'
+          },
+          {
+            src: 'images/final/04-flush-power-socket-tower.jpg',
+            thumbLabel: '4. Flush Power Socket',
+            title: '4. Outer 60 cm Tower with Electrician-Integrated Power Point',
+            desc: 'Cleanly flush-mounted double power point inside the left tower backing panel, with pre-drilled peg holes and utility hooks.'
+          },
+          {
+            src: 'images/final/05-dual-tall-towers-doorway.jpg',
+            thumbLabel: '5. Both Left Towers',
+            title: '5. Stepping Back to 45 cm Depth by the Doorway',
+            desc: 'Making the tall towers 45 cm deep (15 cm shallower than the 60 cm benchtop) gives full-height storage while keeping the doorway bright and unobstructed.'
+          }
+        ]
+      }
+    };
+
+    function initSliders() {
+      ['journey', 'final'].forEach(key => {
+        const container = document.getElementById(key + '-thumbs');
+        const data = sliders[key];
+        container.innerHTML = data.items.map((item, idx) => `
+          <button class="thumb-btn ${idx === 0 ? 'active' : ''}" onclick="setSlide('${key}', ${idx})">
+            <img src="${item.src}" alt="${item.thumbLabel}" loading="lazy" />
+            <span class="thumb-label">${item.thumbLabel}</span>
+          </button>
+        `).join('');
+      });
+    }
+
+    function setSlide(key, idx) {
+      const data = sliders[key];
+      data.index = (idx + data.items.length) % data.items.length;
+      const item = data.items[data.index];
+      document.getElementById(key + '-main-img').src = item.src;
+      document.getElementById(key + '-caption-title').textContent = item.title;
+      document.getElementById(key + '-caption-desc').textContent = item.desc;
+      document.getElementById(key + '-counter').textContent = `${data.index + 1} / ${data.items.length}`;
+
+      const thumbBtns = document.getElementById(key + '-thumbs').querySelectorAll('.thumb-btn');
+      thumbBtns.forEach((btn, i) => btn.classList.toggle('active', i === data.index));
+    }
+
+    function stepSlider(key, delta) {
+      setSlide(key, sliders[key].index + delta);
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    /* =====================================================================
+       2. INTERACTIVE 1:10 SIMULATOR & LIVE CUT-LIST CALCULATOR
+       ===================================================================== */
+    let tallThickMm = 16;
+    let appThickMm = 16;
+    let frameMode = 'hybrid';
+    let backMode = 'ledger';
+    let currentPreset = 'built';
+    let splashGapCm = 1.5;
+    let undersideHeightCm = 88.0;
+    let hoveredZone = null;
+
+    const canvas = document.getElementById('elevCanvas');
+    const ctx = canvas.getContext('2d');
+
+    function calcMetrics() {
+      const tAppCm = appThickMm / 10.0;
+      const tTallCm = tallThickMm / 10.0;
+      const benchW = 135.0 - splashGapCm;
+      const panelCount = frameMode === 'ubox' ? 3 : (frameMode === 'hybrid' ? 2 : 1);
+      const clearSpan = benchW - (panelCount * tAppCm);
+      const bayW = clearSpan / 2.0;
+      const tallInternalW = 665 - (2 * tallThickMm);
+      return { tAppCm, tTallCm, benchW, panelCount, bayW, tallInternalW };
+    }
+
+    function updateAll() {
+      const thVal = document.getElementById('thick-select').value;
+      if (thVal === '16') { tallThickMm = 16; appThickMm = 16; }
+      else if (thVal === '18') { tallThickMm = 18; appThickMm = 18; }
+      else { tallThickMm = 16; appThickMm = 18; }
+
+      frameMode = document.getElementById('frame-select').value;
+      backMode = document.getElementById('back-select').value;
+      currentPreset = document.getElementById('preset-select').value;
+      splashGapCm = parseFloat(document.getElementById('gap-slider').value);
+      undersideHeightCm = parseFloat(document.getElementById('height-slider').value);
+
+      document.getElementById('thick-readout').textContent = thVal === 'mix' ? '16 / 18 mm' : thVal + ' mm';
+      document.getElementById('slider-readout').textContent = `${Math.round(splashGapCm * 10)}mm | ${undersideHeightCm.toFixed(1)}cm`;
+
+      const metrics = calcMetrics();
+      const dryerAirMm = ((metrics.bayW - 59.0) * 5).toFixed(1);
+      const washerAirMm = ((metrics.bayW - 60.0) * 5).toFixed(1);
+      const depthWarning = backMode === 'fullback' ? ` • Depth: ${600 - appThickMm}mm` : ' • Full 600mm Depth';
+      document.getElementById('clearance-summary').textContent =
+        `Dryer air gap: ${dryerAirMm}mm/side | Washer: ${washerAirMm}mm/side${depthWarning}`;
+      document.getElementById('insp-badge').textContent =
+        `Each Bay: ${metrics.bayW.toFixed(2)} cm (${Math.round(metrics.bayW * 10)} mm) | Panels: ${metrics.panelCount}×${appThickMm}mm`;
+
+      renderCutTables(metrics);
+      draw();
+    }
+
+    function renderCutTables(m) {
+      const hMm = Math.round(undersideHeightCm * 10);
+      const benchMm = Math.round(m.benchW * 10);
+      const bayMm = Math.round(m.bayW * 10);
+      const panelDepthMm = backMode === 'fullback' ? (585 - appThickMm) : 580;
+
+      document.getElementById('cut-bench-len').textContent = `${benchMm} × 600 × 28 mm`;
+      document.getElementById('cut-oak-shelf').textContent = `${2000 - benchMm - 3} × 600 × 28 mm`;
+      document.getElementById('cut-gap-len').textContent = `${Math.round(splashGapCm * 10)} mm (Sanitary Caulk)`;
+
+      const modeNames = {
+        hybrid: 'Built Hybrid (2 Panels)',
+        ubox: '3-Sided U-Box Frame',
+        ledger: 'Minimal (1 Divider)'
+      };
+      document.getElementById('cut-mode-badge').textContent = `${modeNames[frameMode]} • ${appThickMm}mm`;
+      document.getElementById('cut-tall-badge').textContent = `${tallThickMm} mm Melamine`;
+
+      let appRows = '';
+      appRows += `<div class="stat-row"><span>• Center Vertical Divider (1×):</span><span class="mono">${hMm} × ${panelDepthMm} × ${appThickMm} mm</span></div>`;
+      if (frameMode === 'hybrid' || frameMode === 'ubox') {
+        appRows += `<div class="stat-row"><span>• Right End Gable beside Sink (1×):</span><span class="mono">${hMm} × ${panelDepthMm} × ${appThickMm} mm</span></div>`;
+      }
+      if (frameMode === 'ubox') {
+        appRows += `<div class="stat-row"><span>• Left End Gable beside Tall Unit (1×):</span><span class="mono">${hMm} × ${panelDepthMm} × ${appThickMm} mm</span></div>`;
+        const topRailLen = benchMm - (2 * appThickMm);
+        appRows += `<div class="stat-row"><span>• Top Stretcher Rails (2×):</span><span class="mono">${topRailLen} × 100 × ${appThickMm} mm</span></div>`;
+      } else if (frameMode === 'hybrid') {
+        appRows += `<div class="stat-row"><span>• Top Fixing Cleats (2×):</span><span class="mono">${bayMm} × 80 × ${appThickMm} mm</span></div>`;
+      }
+
+      if (backMode === 'ledger') {
+        appRows += `<div class="stat-row"><span>• Rear Wall Stud Ledger (Pine):</span><span class="mono">${benchMm} × 70 × 35 mm</span></div>`;
+      } else if (backMode === 'rail') {
+        appRows += `<div class="stat-row"><span>• Rear Wall Stretcher Rail:</span><span class="mono">${benchMm} × 120 × ${appThickMm} mm</span></div>`;
+      } else {
+        appRows += `<div class="stat-row"><span>• Full Solid Back Panel:</span><span class="mono">${benchMm} × ${hMm} × ${appThickMm} mm</span></div>`;
+      }
+      appRows += `<div class="stat-row"><span>• Clear Width Per Appliance Bay:</span><span class="mono" style="font-weight:700;">${bayMm} mm (${m.bayW.toFixed(1)} cm)</span></div>`;
+      document.getElementById('appliance-cut-rows').innerHTML = appRows;
+
+      let tallRows = '';
+      if (currentPreset === 'built') {
+        const leftInt = 600 - (2 * tallThickMm);
+        const rightInt = 730 - (2 * tallThickMm);
+        tallRows += `<div class="stat-row"><span>• Vertical Gables (4× Pre-drilled):</span><span class="mono">2150 × 450 × ${tallThickMm} mm</span></div>`;
+        tallRows += `<div class="stat-row"><span>• Outer 60cm Utility Shelves (5×):</span><span class="mono">${leftInt} × 450 × ${tallThickMm} mm</span></div>`;
+        tallRows += `<div class="stat-row"><span>• Inner 73cm Basket Shelves (5×):</span><span class="mono">${rightInt} × 450 × ${tallThickMm} mm</span></div>`;
+        tallRows += `<div class="stat-row"><span>• White Backing Boards (3mm MDF):</span><span class="mono">600mm + 730mm (GPO cutout)</span></div>`;
+      } else {
+        tallRows += `<div class="stat-row"><span>• Vertical Gable Sides (4×):</span><span class="mono">2150 × 450 × ${tallThickMm} mm</span></div>`;
+        tallRows += `<div class="stat-row"><span>• Top, Base & Plinth Panels (6×):</span><span class="mono">${m.tallInternalW} × 450 × ${tallThickMm} mm</span></div>`;
+        tallRows += `<div class="stat-row"><span>• Adjustable Shelves (7×):</span><span class="mono">${m.tallInternalW} × 445 × ${tallThickMm} mm</span></div>`;
+        tallRows += `<div class="stat-row"><span>• White Backing Boards (2×):</span><span class="mono">2150 × 665 × 3 mm</span></div>`;
+      }
+      document.getElementById('tall-cut-rows').innerHTML = tallRows;
+    }
+
+    const ox = 75;
+    const oy = 352;
+    const scaleX = 2.8;
+    const scaleY = 1.4;
+    function cx(cm) { return ox + cm * scaleX; }
+    function cy(cm) { return oy - cm * scaleY; }
+    function cw(cm) { return cm * scaleX; }
+    function ch(cm) { return cm * scaleY; }
+
+    function getZones() {
+      const m = calcMetrics();
+      const leftGableW = frameMode === 'ubox' ? m.tAppCm : 0;
+      const rightGableW = (frameMode === 'hybrid' || frameMode === 'ubox') ? m.tAppCm : 0;
+      const bay2Start = 133.0 + leftGableW;
+      const divStart = bay2Start + m.bayW;
+      const bay1Start = divStart + m.tAppCm;
+      const rightGableStart = bay1Start + m.bayW;
+
+      const list = [
+        { id: 'left_tall', xCm: 0, wCm: 133.0, yBottomCm: 0, hCm: 215, label: `Left Tall Storage (133.0 cm W × 45.0 cm D • ${tallThickMm}mm Melamine)`, desc: 'Built as a 60 cm outer utility tower (with flush electrician-mounted GPO 1) and a 73 cm inner tower holding 6 grey laundry baskets in a 3×2 grid.' },
+        { id: 'ovh_left', xCm: 133.0, wCm: 45.0, yBottomCm: 145, hCm: 70, label: 'Overhead Cabinet 3 (45.0 cm W)', desc: 'Single-door white cabinet aligned flush with the left edge of the Eureka Oak benchtop at 195 cm from right.' },
+        { id: 'ovh_mid', xCm: 178.0, wCm: 90.0, yBottomCm: 145, hCm: 70, label: 'Overhead Cabinet 2 (90.0 cm W)', desc: 'Double-door white cabinet spanning over the dryer and washer bays.' },
+        { id: 'ovh_right', xCm: 268.0, wCm: 60.0, yBottomCm: 145, hCm: 70, label: 'Overhead Cabinet 1 (60.0 cm W)', desc: 'Mounted above Everhard sink & tiled splashback.' },
+        { id: 'benchtop', xCm: 133.0, wCm: m.benchW, yBottomCm: undersideHeightCm, hCm: 2.8, label: `Practa Eureka Oak Benchtop (${m.benchW.toFixed(1)} cm W × 60.0 cm D × 2.8 cm H)`, desc: `Cut to ${Math.round(m.benchW * 10)} mm with the Kreg Accu-Cut 600mm jig; includes a rear circular cable grommet below GPO 2.` },
+        { id: 'dryer_bay', xCm: bay2Start, wCm: m.bayW, yBottomCm: 0, hCm: undersideHeightCm, label: `Bay 2: Haier 8 kg Heat Pump Dryer (590 mm machine in ${Math.round(m.bayW * 10)} mm bay)`, desc: `${((m.bayW - 59) * 5).toFixed(1)} mm side clearance per side + ${Math.round((undersideHeightCm - 85) * 10)} mm top clearance.` },
+        { id: 'divider', xCm: divStart, wCm: m.tAppCm, yBottomCm: 0, hCm: undersideHeightCm, label: `Center Vertical Divider (${Math.round(undersideHeightCm * 10)} × 580 × ${appThickMm} mm Melamine)`, desc: 'No floor drilling: sealed to floor tiles with sanitary silicone and anchored to top/rear support rails.' },
+        { id: 'washer_bay', xCm: bay1Start, wCm: m.bayW, yBottomCm: 0, hCm: undersideHeightCm, label: `Bay 1: Black Samsung Washer (600 mm machine in ${Math.round(m.bayW * 10)} mm bay)`, desc: `${((m.bayW - 60) * 5).toFixed(1)} mm side clearance per side; hoses exit right into Everhard sink cabinet.` },
+        { id: 'gap', xCm: 268.0 - splashGapCm, wCm: splashGapCm, yBottomCm: undersideHeightCm, hCm: 2.8, label: `${Math.round(splashGapCm * 10)} mm Water-Splash Silicone Joint`, desc: 'Sealed with wet-area sanitary caulk where the benchtop and right panel meet the Everhard trough.' },
+        { id: 'sink', xCm: 268.0, wCm: 60.0, yBottomCm: 0, hCm: 88.0, label: 'Existing Everhard Laundry Trough (60.0 cm W × ~50.0 cm D)', desc: 'Corner unit; the Right Gable Panel bridges the 10 cm depth difference between the 50 cm sink and 60 cm benchtop.' }
+      ];
+      if (leftGableW > 0) {
+        list.push({ id: 'left_gable', xCm: 133.0, wCm: leftGableW, yBottomCm: 0, hCm: undersideHeightCm, label: `U-Box Left Gable Panel (${Math.round(undersideHeightCm * 10)} × 580 × ${appThickMm} mm)`, desc: 'Left side of pre-assembled 3-sided U-box frame.' });
+      }
+      if (rightGableW > 0) {
+        list.push({ id: 'right_gable', xCm: rightGableStart, wCm: rightGableW, yBottomCm: 0, hCm: undersideHeightCm, label: `Right End Gable Panel beside Sink (${Math.round(undersideHeightCm * 10)} × 580 × ${appThickMm} mm)`, desc: 'Supports the right end of the 60 cm deep Eureka Oak benchtop beside the 50 cm deep Everhard sink cabinet.' });
+      }
+      return list;
+    }
+
+    function draw() {
+      const fg = '#0f172a';
+      const muted = '#475569';
+      const border = '#cbd5e1';
+      const xray = document.getElementById('xray-toggle').checked;
+      const m = calcMetrics();
+
+      const leftGableW = frameMode === 'ubox' ? m.tAppCm : 0;
+      const rightGableW = (frameMode === 'hybrid' || frameMode === 'ubox') ? m.tAppCm : 0;
+      const bay2Start = 133.0 + leftGableW;
+      const divStart = bay2Start + m.bayW;
+      const bay1Start = divStart + m.tAppCm;
+      const rightGableStart = bay1Start + m.bayW;
+
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      // Wall background
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(cx(0), cy(232), cw(328), ch(232));
+      ctx.strokeStyle = border;
+      ctx.lineWidth = 1;
+      ctx.strokeRect(cx(0), cy(232), cw(328), ch(232));
+
+      // Top Dimension Ruler
+      ctx.fillStyle = muted;
+      ctx.font = '11px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('← LEFT DOORWAY (0 cm)', cx(32), cy(237));
+      ctx.fillText('133.0 cm Left Storage | 195.0 cm from Right (Flush Line)', cx(140), cy(237));
+      ctx.fillText('RIGHT WALL / SINK (328.0 cm) →', cx(290), cy(237));
+
+      // Floor tiles
+      ctx.fillStyle = '#e2e8f0';
+      ctx.fillRect(cx(0) - 50, oy, cw(328) + 65, 22);
+      ctx.strokeStyle = '#94a3b8';
+      ctx.beginPath();
+      ctx.moveTo(cx(0) - 50, oy);
+      ctx.lineTo(cx(328) + 15, oy);
+      ctx.stroke();
+
+      // Left Doorway Jamb
+      ctx.fillStyle = '#f1f5f9';
+      ctx.fillRect(cx(0) - 44, cy(205), 42, ch(205));
+      ctx.strokeStyle = muted;
+      ctx.strokeRect(cx(0) - 44, cy(205), 42, ch(205));
+      ctx.fillStyle = '#e0f2fe';
+      ctx.fillRect(cx(0) - 36, cy(190), 26, ch(105));
+
+      // 1. LEFT TALL STORAGE (0 to 133.0 cm)
+      const tallTop = 215;
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = '#334155';
+      ctx.lineWidth = 1.5;
+
+      if (currentPreset === 'built') {
+        ctx.fillRect(cx(0), cy(tallTop), cw(60.0), ch(tallTop));
+        ctx.strokeRect(cx(0), cy(tallTop), cw(60.0), ch(tallTop));
+        [28, 52, 76, 155].forEach(sh => {
+          ctx.fillStyle = '#cbd5e1';
+          ctx.fillRect(cx(m.tTallCm), cy(sh), cw(60.0 - 2 * m.tTallCm), ch(m.tTallCm));
+        });
+
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(cx(60.0), cy(tallTop), cw(73.0), ch(tallTop));
+        ctx.strokeRect(cx(60.0), cy(tallTop), cw(73.0), ch(tallTop));
+        [52, 92, 132].forEach(sh => {
+          ctx.fillStyle = '#cbd5e1';
+          ctx.fillRect(cx(60.0 + m.tTallCm), cy(sh), cw(73.0 - 2 * m.tTallCm), ch(m.tTallCm));
+        });
+        const basketTiers = [
+          { yBase: 4, h: 44 },
+          { yBase: 54, h: 34 },
+          { yBase: 94, h: 34 }
+        ];
+        basketTiers.forEach(t => {
+          [64, 98].forEach(bx => {
+            ctx.fillStyle = '#e2e8f0';
+            ctx.strokeStyle = '#64748b';
+            ctx.lineWidth = 1.2;
+            ctx.fillRect(cx(bx), cy(t.yBase + t.h), cw(30), ch(t.h));
+            ctx.strokeRect(cx(bx), cy(t.yBase + t.h), cw(30), ch(t.h));
+            ctx.fillStyle = '#334155';
+            ctx.fillRect(cx(bx + 9), cy(t.yBase + t.h - 6), cw(12), ch(3.5));
+          });
+        });
+      } else if (currentPreset === 'A') {
+        [0, 66.5].forEach(startCm => {
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(cx(startCm), cy(tallTop), cw(66.5), ch(tallTop));
+          ctx.strokeRect(cx(startCm), cy(tallTop), cw(66.5), ch(tallTop));
+          [45, undersideHeightCm + 2.8, 135, 175].forEach(sh => {
+            ctx.fillStyle = Math.abs(sh - (undersideHeightCm + 2.8)) < 0.5 ? '#c8965a' : '#cbd5e1';
+            ctx.fillRect(cx(startCm + m.tTallCm), cy(sh), cw(66.5 - 2 * m.tTallCm), ch(2.0));
+          });
+        });
+      } else {
+        ctx.fillRect(cx(0), cy(tallTop), cw(66.5), ch(tallTop));
+        ctx.strokeRect(cx(0), cy(tallTop), cw(66.5), ch(tallTop));
+        ctx.fillStyle = '#cbd5e1';
+        ctx.fillRect(cx(22), cy(175), cw(m.tTallCm), ch(168));
+        ctx.fillRect(cx(m.tTallCm), cy(175), cw(66.5 - 2 * m.tTallCm), ch(m.tTallCm));
+        [45, 90, 135].forEach(sh => {
+          ctx.fillRect(cx(22 + m.tTallCm), cy(sh), cw(66.5 - 22 - 2 * m.tTallCm), ch(m.tTallCm));
+        });
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(cx(66.5), cy(tallTop), cw(66.5), ch(tallTop));
+        ctx.strokeRect(cx(66.5), cy(tallTop), cw(66.5), ch(tallTop));
+        ctx.fillStyle = '#c8965a';
+        ctx.fillRect(cx(66.5 + m.tTallCm), cy(undersideHeightCm + 2.8), cw(66.5 - 2 * m.tTallCm), ch(2.8));
+      }
+
+      // 2. OVERHEAD CABINETS
+      [
+        { x: 133.0, w: 45.0, doors: 1, label: '45 cm Overhead' },
+        { x: 178.0, w: 90.0, doors: 2, label: '90 cm Overhead' },
+        { x: 268.0, w: 60.0, doors: 1, label: '60 cm Overhead' }
+      ].forEach(o => {
+        ctx.fillStyle = '#ffffff';
+        ctx.strokeStyle = '#334155';
+        ctx.lineWidth = 1.5;
+        ctx.fillRect(cx(o.x), cy(215), cw(o.w), ch(70));
+        ctx.strokeRect(cx(o.x), cy(215), cw(o.w), ch(70));
+        if (o.doors === 2) {
+          ctx.beginPath();
+          ctx.moveTo(cx(o.x + o.w / 2), cy(215));
+          ctx.lineTo(cx(o.x + o.w / 2), cy(145));
+          ctx.stroke();
+        }
+        ctx.fillStyle = muted;
+        ctx.font = '11px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(o.label, cx(o.x + o.w / 2), cy(180));
+      });
+
+      // Flush Line at 133.0 cm
+      ctx.save();
+      ctx.setLineDash([5, 4]);
+      ctx.strokeStyle = '#0f172a';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(cx(133.0), cy(225));
+      ctx.lineTo(cx(133.0), cy(0));
+      ctx.stroke();
+      ctx.restore();
+
+      // 3. EVERHARD SINK
+      ctx.fillStyle = '#f1f5f9';
+      ctx.fillRect(cx(268.0), cy(118), cw(60.0), ch(30));
+      ctx.strokeRect(cx(268.0), cy(118), cw(60.0), ch(30));
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(cx(268.0), cy(88.0), cw(60.0), ch(88.0));
+      ctx.strokeRect(cx(268.0), cy(88.0), cw(60.0), ch(88.0));
+      ctx.fillStyle = '#94a3b8';
+      ctx.fillRect(cx(268.0), cy(88.0), cw(60.0), ch(4));
+      ctx.fillStyle = muted;
+      ctx.fillText('Everhard 60cm Sink', cx(298), cy(45));
+
+      // 4. BACK WALL / LEDGER
+      if (backMode === 'fullback') {
+        ctx.fillStyle = '#e2e8f0';
+        ctx.fillRect(cx(133.0), cy(undersideHeightCm), cw(m.benchW), ch(undersideHeightCm));
+      }
+      if (xray) {
+        ctx.save();
+        ctx.setLineDash([4, 3]);
+        if (backMode === 'ledger') {
+          ctx.fillStyle = '#fef3c7';
+          ctx.strokeStyle = '#d97706';
+          ctx.fillRect(cx(133.0), cy(undersideHeightCm), cw(m.benchW), ch(7.0));
+          ctx.strokeRect(cx(133.0), cy(undersideHeightCm), cw(m.benchW), ch(7.0));
+        } else if (backMode === 'rail') {
+          ctx.fillStyle = '#e0f2fe';
+          ctx.strokeStyle = '#0284c7';
+          ctx.fillRect(cx(133.0), cy(undersideHeightCm), cw(m.benchW), ch(10.0));
+          ctx.strokeRect(cx(133.0), cy(undersideHeightCm), cw(m.benchW), ch(10.0));
+        }
+        ctx.restore();
+      }
+
+      // 5. APPLIANCE BAY VERTICAL MELAMINE PANELS
+      ctx.fillStyle = '#bae6fd';
+      ctx.strokeStyle = '#0284c7';
+      ctx.lineWidth = 1.5;
+      if (leftGableW > 0) {
+        ctx.fillRect(cx(133.0), cy(undersideHeightCm), cw(leftGableW), ch(undersideHeightCm));
+        ctx.strokeRect(cx(133.0), cy(undersideHeightCm), cw(leftGableW), ch(undersideHeightCm));
+      }
+      ctx.fillRect(cx(divStart), cy(undersideHeightCm), cw(m.tAppCm), ch(undersideHeightCm));
+      ctx.strokeRect(cx(divStart), cy(undersideHeightCm), cw(m.tAppCm), ch(undersideHeightCm));
+      if (rightGableW > 0) {
+        ctx.fillRect(cx(rightGableStart), cy(undersideHeightCm), cw(rightGableW), ch(undersideHeightCm));
+        ctx.strokeRect(cx(rightGableStart), cy(undersideHeightCm), cw(rightGableW), ch(undersideHeightCm));
+      }
+
+      // 6. WATER-SPLASH GAP & EUREKA OAK BENCHTOP
+      ctx.fillStyle = '#38bdf8';
+      ctx.fillRect(cx(268.0 - splashGapCm), cy(undersideHeightCm + 2.8), cw(splashGapCm), ch(2.8));
+
+      ctx.fillStyle = '#c8965a';
+      ctx.strokeStyle = '#78350f';
+      ctx.lineWidth = 1.5;
+      ctx.fillRect(cx(133.0), cy(undersideHeightCm + 2.8), cw(m.benchW), ch(2.8));
+      ctx.strokeRect(cx(133.0), cy(undersideHeightCm + 2.8), cw(m.benchW), ch(2.8));
+
+      // 7. APPLIANCES
+      const dx = bay2Start + (m.bayW - 59.0) / 2;
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = '#475569';
+      ctx.fillRect(cx(dx), cy(85.0), cw(59.0), ch(85.0));
+      ctx.strokeRect(cx(dx), cy(85.0), cw(59.0), ch(85.0));
+      ctx.beginPath();
+      ctx.arc(cx(dx + 29.5), cy(46), cw(18), 0, Math.PI * 2);
+      ctx.fillStyle = '#1e293b';
+      ctx.fill();
+      ctx.fillStyle = '#0f172a';
+      ctx.font = 'bold 10px sans-serif';
+      ctx.fillText('HAIER 8KG DRYER', cx(dx + 29.5), cy(75));
+
+      const wx = bay1Start + (m.bayW - 60.0) / 2;
+      ctx.fillStyle = '#1e293b';
+      ctx.strokeStyle = '#0f172a';
+      ctx.fillRect(cx(wx), cy(85.0), cw(60.0), ch(85.0));
+      ctx.strokeRect(cx(wx), cy(85.0), cw(60.0), ch(85.0));
+      ctx.beginPath();
+      ctx.arc(cx(wx + 30.0), cy(46), cw(18.5), 0, Math.PI * 2);
+      ctx.fillStyle = '#0f172a';
+      ctx.fill();
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillText('SAMSUNG WASHER', cx(wx + 30.0), cy(75));
+
+      // 8. X-RAY GPOs & BENCHTOP GROMMET
+      if (xray) {
+        ctx.fillStyle = '#334155';
+        ctx.fillRect(cx(28.5) - 10, cy(112), 20, 12);
+        ctx.fillRect(cx(185.0) - 10, cy(122), 20, 12);
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 9px sans-serif';
+        ctx.fillText('GPO1', cx(28.5), cy(109));
+        ctx.fillText('GPO2', cx(185.0), cy(119));
+
+        ctx.fillStyle = '#0f172a';
+        ctx.beginPath();
+        ctx.arc(cx(185.0), cy(undersideHeightCm + 2.8), 4.5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = '#334155';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(cx(185.0), cy(undersideHeightCm + 2.8));
+        ctx.quadraticCurveTo(cx(182.0), cy(106), cx(184.0), cy(120));
+        ctx.moveTo(cx(185.0), cy(undersideHeightCm + 2.8));
+        ctx.quadraticCurveTo(cx(188.0), cy(106), cx(186.0), cy(120));
+        ctx.stroke();
+      }
+
+      if (hoveredZone) {
+        ctx.save();
+        ctx.strokeStyle = '#0f172a';
+        ctx.lineWidth = 2.5;
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.08)';
+        ctx.fillRect(cx(hoveredZone.xCm), cy(hoveredZone.yBottomCm + hoveredZone.hCm), cw(hoveredZone.wCm), ch(hoveredZone.hCm));
+        ctx.strokeRect(cx(hoveredZone.xCm), cy(hoveredZone.yBottomCm + hoveredZone.hCm), cw(hoveredZone.wCm), ch(hoveredZone.hCm));
+        ctx.restore();
+      }
+
+      ctx.fillStyle = fg;
+      ctx.font = 'bold 11px monospace';
+      ctx.fillText('← 60cm Utility + 73cm Basket Tower (133cm) →', cx(66.5), oy + 16);
+      ctx.fillText(`← ${m.bayW.toFixed(1)} cm →`, cx(bay2Start + m.bayW / 2), oy + 16);
+      ctx.fillText(`← ${m.bayW.toFixed(1)} cm →`, cx(bay1Start + m.bayW / 2), oy + 16);
+      ctx.fillText('← 60.0 cm Sink →', cx(298), oy + 16);
+    }
+
+    canvas.addEventListener('mousemove', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      const mx = (e.clientX - rect.left) * (canvas.width / rect.width);
+      const my = (e.clientY - rect.top) * (canvas.height / rect.height);
+      const cmX = (mx - ox) / scaleX;
+      const cmY = (oy - my) / scaleY;
+
+      let found = null;
+      const priorityIds = ['left_gable', 'divider', 'right_gable', 'gap', 'benchtop'];
+      for (const z of getZones()) {
+        if (cmX >= z.xCm && cmX <= z.xCm + z.wCm && cmY >= z.yBottomCm && cmY <= z.yBottomCm + z.hCm) {
+          found = z;
+          if (priorityIds.includes(z.id)) break;
+        }
+      }
+      if (found !== hoveredZone) {
+        hoveredZone = found;
+        if (found) {
+          document.getElementById('insp-title').textContent = found.label;
+          document.getElementById('insp-desc').textContent = found.desc;
+        } else {
+          document.getElementById('insp-title').textContent = 'Hover over any panel, appliance bay, or cabinet in the drawing above to inspect dimensions';
+          document.getElementById('insp-desc').textContent = 'Cut lists below update automatically as you adjust thickness, framing style, or sliders.';
+        }
+        draw();
+      }
+    });
+
+    initSliders();
+    updateAll();
+  </script>
+</body>
+</html>
